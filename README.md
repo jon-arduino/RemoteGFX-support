@@ -19,3 +19,6 @@ on the connection screen.
 ## ESP32 Library
 The companion ESP32PhoneDisplay library is available at:
 https://github.com/jon-arduino/ESP32PhoneDisplay
+
+## Privacy
+See the [RemoteGFX Privacy Policy](PRIVACY.md).
